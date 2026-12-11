@@ -609,4 +609,4 @@ These are not implemented features:
 
 ## 16. License
 
-The previous README declared the project to be licensed under the MIT License. No standalone `LICENSE` file is present in this repository, so the intended license should be confirmed and recorded in a license file.
+This project is licensed under the MIT License. See [LICENSE.md](LICENSE.md) for the full license text.
